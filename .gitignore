@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+# outputs and data are not committed
+output/
+notebook/data/**/*.csv
+*.tif
+*.czi

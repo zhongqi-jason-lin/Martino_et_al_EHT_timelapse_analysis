@@ -1,0 +1,8 @@
+{
+ "260326": {"analysed": true, "frame_cap": 30, "frames_dropped": 1, "frames_dropped_after_bleach": 3, "color": "#7a8c54"},
+ "260401": {"analysed": false, "reason": "low G3BP1 signal-to-background", "frames_dropped": 0},
+ "260402": {"analysed": true, "frames_dropped": 1, "color": "#4a7c59"},
+ "260409": {"analysed": true, "frames_dropped": 3, "color": "#b7472a"},
+ "260410": {"analysed": false, "reason": "duplicate of 260409"},
+ "260414": {"analysed": true, "frames_dropped": 1, "color": "#8b7aab"}
+}

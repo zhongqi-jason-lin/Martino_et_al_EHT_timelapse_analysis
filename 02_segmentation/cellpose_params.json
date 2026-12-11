@@ -1,0 +1,7 @@
+{
+  "diameter": 30,
+  "flow_threshold": 0.3,
+  "cellprob_threshold": 0,
+  "min_size": 30,
+  "stitch_threshold": 0.25
+}

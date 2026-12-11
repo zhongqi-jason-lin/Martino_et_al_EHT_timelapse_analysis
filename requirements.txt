@@ -1,0 +1,38 @@
+# Three conda environments (create them with the commands below; the lists that follow are their packages):
+#   eht_napari  annotation (04_annotation: seed.sh, review.sh, run.sh, build.sh)
+#   eht_motile  pass2.sh
+#   cellpose    01-03, 05, 06 and the notebook
+#
+#     conda create -y -n eht_napari -c conda-forge python=3.13 "napari=0.5.0" pyqt numpy scipy \
+#         scikit-image tifffile pandas
+#     conda create -y -n eht_motile -c conda-forge python=3.11 "napari=0.6.6" pyqt
+#     conda activate eht_motile && pip install "motile-tracker==5.0.0" "motile<1" "funtracks==2.2.1"   # motile 1.0 renamed classes the plugin uses
+#     conda create -y -n cellpose -c conda-forge python=3.10 numpy scipy scikit-image \
+#         tifffile pandas matplotlib pyarrow "statsmodels=0.14.6" jupyter
+#     conda activate cellpose && pip install "torch==2.10.0" "cellpose==4.0.8" aicspylibczi
+
+# --- eht_napari ---
+napari==0.5.0
+pyqt5            # Qt backend
+magicgui         # seed.py widgets
+qtpy
+numpy
+scipy
+scikit-image
+tifffile
+pandas
+
+# --- cellpose ---
+matplotlib
+pyarrow               # parquet engine
+statsmodels==0.14.6   # Cox PH
+torch==2.10.0
+cellpose==4.0.8
+aicspylibczi          # CZI reading
+
+# --- eht_motile (not with napari 0.5.0) ---
+# napari==0.6.6
+# motile-tracker==5.0.0
+# motile<1
+# funtracks==2.2.1
+# networkx
